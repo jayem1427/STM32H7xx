@@ -1,0 +1,6 @@
+{
+    "files.associations": {
+        "btt_octopus_pro_map.h": "c",
+        "btt_octopus_max_map.h": "c"
+    }
+}

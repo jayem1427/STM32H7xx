@@ -132,7 +132,7 @@
 #elif defined(BOARD_BTT_OCTOPUS_PRO)
   #include "boards/btt_octopus_pro_map.h"
 #elif defined(BOARD_BTT_SCYLLA)
-  #include "boards/btt_scylla_map.h"
+  #include "boards/btt_scylla_adjusted_for_milo_wiring_map.h"
 #elif defined(BOARD_WEACT_MINI)
   #include "boards/weact_mini_map.h"
 #elif defined(BOARD_REFERENCE)
