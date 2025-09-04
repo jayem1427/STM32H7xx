@@ -138,7 +138,7 @@
 #elif defined(BOARD_REFERENCE)
   #include "boards/reference_map.h"
 #elif defined(BOARD_MY_MACHINE)
-  #include "boards/my_machine_map.h"
+  #include "boards/btt_scylla_adjusted_for_milo_wiring_map.h"
 #else // default board
   #include "boards/generic_map.h"
 #endif
